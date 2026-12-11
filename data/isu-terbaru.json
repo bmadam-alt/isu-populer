@@ -1,202 +1,14 @@
 {
- "dibuat": "2026-12-11T22:41+07:00",
- "keterangan": "Indonesia (Bahasa Indonesia) · 24 jam terakhir · 11 Dec 2026 22:41 WIB · 1 tema",
+ "dibuat": "2026-12-11T22:57+07:00",
+ "keterangan": "Indonesia (Bahasa Indonesia) · 24 jam terakhir · 11 Dec 2026 22:57 WIB · 1 tema",
  "tema": [
   "Kota Bogor"
  ],
  "isu": [
   {
-   "id": "b838db411505",
-   "tema": "Kota Bogor",
-   "peringkat": 1,
-   "label": "Waspada · Hujan · Desember · Cuaca",
-   "skor": 14.3,
-   "ringkasan": "Isu ini dibahas dalam 5 berita dari 5 sumber antara 10 Dec 2026 dan 11 Dec 2026. Inti pemberitaan: “Waspada Hujan Petir di Akhir Pekan, Simak Prakiraan Cuaca Kota Bogor Besok Sabtu 12 Desember 2026”. Topik yang sering muncul: hujan, desember, cuaca, petir, prakiraan.",
-   "judul_utama": "Waspada Hujan Petir di Akhir Pekan, Simak Prakiraan Cuaca Kota Bogor Besok Sabtu 12 Desember 2026",
-   "kata_kunci": [
-    "hujan",
-    "desember",
-    "cuaca",
-    "petir",
-    "prakiraan",
-    "jabodetabek"
-   ],
-   "sorotan": [
-    "BMKG Peringatkan Cuaca Ekstrem Jabodetabek 11 Desember: Jaksel dan Bogor Siaga Hujan Lebat (Kompas.tv)",
-    "Prakiraan Cuaca Jawa Barat Sabtu 12 Desember 2026, Bogor, Cianjur hingga Purwakarta Hujan Sedang (Tribunnews.com)",
-    "Cuaca Kota Bogor 11 Desember 2026: Hujan Petir Berpotensi Turun Siang Hari (NARASI TODAY)"
-   ],
-   "sumber": [
-    {
-     "judul": "Waspada Hujan Petir di Akhir Pekan, Simak Prakiraan Cuaca Kota Bogor Besok Sabtu 12 Desember 2026",
-     "tautan": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeHBRekJHQXZ4Q1d3Sk8wdzRzQmh3TXRFaTZORFdsYkdKX2dzTWN3aU9wR3VGcTNRcGlkZk44YS1pZ3FJSnVPWWhWcGJ0N1ZwTVNkc0V5eXFWcXoxbUNlOEJSQWY4S29ObWt0WEpSYTA2OUI1YXFPcTRqUm4zdVpjM2hXTHFkWFg3U0g4dy04OHYwVTVYbDIxNHkxMWhUV1M4VTNMR0NqcFplU1lXclcwZk1mMUt0VjdKdk80WUxuYVNvczQxMXY5TXJEZWxrU1RsUUdYWGJmNVZwQWc?oc=5",
-     "media": "Tribunnewsbogor.com",
-     "platform": "Google News",
-     "terbit": "2026-12-11T20:12+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Prakiraan Cuaca Jawa Barat Sabtu 12 Desember 2026, Bogor, Cianjur hingga Purwakarta Hujan Sedang",
-     "tautan": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSEctaHJXWm1EdXdib3hvNmlxbG96QS1WVEtncVJNMGNJMmowbHZwWXhoSHpVSFphYW5BN1M2Rk9XWFo4Ukhrdk1Id2tQZ0JfTTVmaENicmdGN1lUTko3RkI3cm9fOUlPUzNfQVBnYThFSW1HZGUwTENfdEVDQkFTa3NPRXVpa09RMVItaENfWnZDSFhxWkQ2MFdXTy1NRVlLc2Y2X0ZzSF8zZnNmSVUycmRzd0x4T2xFSGZfVUtILW1aSmJlTUY0NV9XcjBQODlSRElxaHVjUQ?oc=5",
-     "media": "Tribunnews.com",
-     "platform": "Google News",
-     "terbit": "2026-12-11T18:58+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Cuaca Kota Bogor 11 Desember 2026: Hujan Petir Berpotensi Turun Siang Hari",
-     "tautan": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcXc5LXZQekpNbExPbUZ3djBsYmZlZ3g4U2N5MC01cVZvXzE4dlIydUFtYTJyUGVzNXN5aU1BcXE5S01QVjgzbGhFLWFHdmMzVnU1U3Q4WEliNkNicmllc2pkSDBMOElJZ29Ld1FaS0JCckdTcXhIWXJCQUVOOWVZLXkwR2tkakkxMmtuX2hCOEpyWWVOdldfR0VxSnI5VTlNWDg2THM2YUlTaFZIRWc?oc=5",
-     "media": "NARASI TODAY",
-     "platform": "Google News",
-     "terbit": "2026-12-11T09:51+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "BMKG Peringatkan Cuaca Ekstrem Jabodetabek 11 Desember: Jaksel dan Bogor Siaga Hujan Lebat",
-     "tautan": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOGM0T2lUbzBFMVVDb1RiMDhKMWJDajJKdXl0X2UzOTZLcW1uR0U5UHIxR0w4RVp2MUF0RkpkaXI2a0lJZjIxRDhEVG1hTm04NHB2UkZrSGZXZXFmX21pMGlueU1SYmZIdVVkNUJnYVY4UGh0UjVsSng2TV9DMXhvNnhCend3VnpnN2EwZW0teDhHajNvY19LNGlKLS1YNjhTMVBWNEprbF9YYUdPdS1rQ2F1WWw3NFRPbVBJQ1I1OGpJSVVLcllyN1dR0gHPAUFVX3lxTFBSN18xeEZrNUpGUzM0eUFjSjV2LVlTSlJnRTk2dEY5Z1lHeV9NbGlwdm9iQm1RLXotUGtlejlXLUhWS1h2WGlISUJXYWE4cWNob2dPdVduUnFjLUpJUTF5NFpkQjlLZVBWM0lWa3hoM1RCdXBMQkVXWWlKSTFIalB1RS1zWnNFcVBLVV9VbVhqR09GZTlUcW0xRHpDVmg1MWJJR1RpOXo4ZGJ4ZVp4SHR1ZTdhdk9vODNLdkpkU3hlbndfX2ZCQVBkZWV1NkZhOA?oc=5",
-     "media": "Kompas.tv",
-     "platform": "Google News",
-     "terbit": "2026-12-11T06:57+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Peringatan Dini Jabodetabek 11–12 Desember: Waspada Hujan Lebat di Sejumlah Wilayah",
-     "tautan": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSEJYTlgzb2t2dGJVZHlYWWVERDJDTGc2cmE5T2E3TTJCUHZWU3NyWmxUVGNtZVNCY2MwZ2JOajNOZlhhaUpfZVpHNVhZN1BwRFRuOGw5U3pGNVpFdHBhMU9HV2g1bmJlbkRLbXB6WThCaFN5MUZaaERMTEJyZ0xFVW9RVzdkempCcUZYYW43RkFwLVhGNnVjeFpYZ1gzWGhjRTk3MWdwdTJZckpjN0FfYkZ0YTJOQUxBMUFKQ1VxQzlsZw?oc=5",
-     "media": "MetroTVNews.com",
-     "platform": "Google News",
-     "terbit": "2026-12-11T06:37+07:00",
-     "cuplikan": ""
-    }
-   ],
-   "artikel": [
-    {
-     "jenis": "sumber",
-     "media": "NARASI TODAY",
-     "judul": "Cuaca Kota Bogor 11 Desember 2026: Hujan Petir Berpotensi Turun Siang Hari",
-     "url": "https://narasitoday.com/2026/12/11/cuaca-kota-bogor-11-desember-2026-hujan-petir-berpotensi-turun-siang-hari/",
-     "teks_terkunci": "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"
-    },
-    {
-     "jenis": "sumber",
-     "media": "Kompas.tv",
-     "judul": "BMKG Peringatkan Cuaca Ekstrem Jabodetabek 11 Desember: Jaksel dan Bogor Siaga Hujan Lebat",
-     "url": "https://www.kompas.tv/info-publik/707110/bmkg-peringatkan-cuaca-ekstrem-jabodetabek-11-desember-jaksel-dan-bogor-siaga-hujan-lebat",
-     "teks_terkunci": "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"
-    },
-    {
-     "jenis": "terkait",
-     "media": "https://berandasulsel.com/",
-     "judul": "Waspada Cuaca Sulsel Kamis 10 Desember 2026: Sejumlah Daerah Berpotensi Hujan Sedang dan Angin Kencang",
-     "url": "https://berandasulsel.com/waspada-cuaca-sulsel-kamis-10-desember-2026-sejumlah-daerah-berpotensi-hujan-sedang-dan-angin-kencang/",
-     "teks_terkunci": "Gq4e+2RTXZ8Ja3F5QgOmuSoMfolASHt7i6EdZ1avq5wrB7Eb8xcExDjn3IWNMtMQDfAeMCR4UrNG61Q1DpOio640plsr1vx8JahqBbxsVI75Bt9J7ewm/v8mregm1DY9O3wG1X9l4RwGcnEZsW44ymaW3gVjNL4p7xfVoqiIEMz2tJXfQg3oAfhvfZwfu6HKVOLPuSTsN5BnN0nWC/eKOjQT2atymVvrFHfH5iz1ZNc+nFyQyoPnAUR8CJokejRtlZjNEjEOIQOKjUWxOPMSaVECoMs3YiYCcr7JI8lrfPjJ9jI7ItNw3B+TRLHjRctylrAXHFTqUnfrzFAR+h3wZT9+cQNZ7NSpKwKSJBpwVWFlLjaYrD/SkYPZmftPM15qYFkB80CXaINGv6NZyRzGwGa8ngWq784UstbcMA5jTiO3G+jO7ij+Vrqlq7BHj8Sl6cb80gjM89Ajf8ajLR0haA76zTZU+/Nr9rjczxG41A0SFAtdxQCUhdLQ/MWLO3/MaXFMmcf2xRrHmcN0H6OIP7SHHzBdhgDPS5oO4xh1Du4LZF4ECPB7y8ZT9HvqIz49A2ts4K64TmUlxYrMANMU/5rVtYX4JMo/J/tKFQEsnRlorLaKkzhEifq2jZbeVB1HfL26IH0a2DpzgBUOQFpu6PyTdv0CgiXaAmC/94hpu8l59RRxUjPNxi29X+uw7HouV0kPuPzSqN30TNrAGKxSBE/u8l7VuVtvL4HJU3+uaDKvosNQnxkz0y2ZQZNJQIK0o7x4XGfD6nNj4CvbYuE2O1CVMlAiWzkgh/SHV9f2g/bi0FvU+H5y8EZ7EhEfF5K1uNNXumZocbSgj6usYwMW48ljJLu3GYQa3SbviZ1jaYw0meAtZ5wC7PVtzwVLa0CwH+1Eo+wPM0JpZgBYzg++2EQGryaWrKAltdhKm3bWOqAO0H8n6Nk9DK5bbK6dZxgOSmiloq3/eFWfV550oBx+SOr6pWZheqHl/i0WujUQ0SWuAoBBQspxegyyS/e1SmlDIrlyjmsDKlJPA97gBBzR9Ohpydy7S6thR0POVSztu7qbV5eaPG+JlcXG1Ccyvw56oCoHLcVNaVvlfzcHPWaRXnl0/Dvwcmqqp5C8kMUe9lp9pJOvc4ttGkh0eMuDDFf0vUWgph5E2EE33WUXVOqopzjz37EqkhU+JCxmcG0sVrWS+9Xf1O8VORMGLz/OGoboGpoKyjntjyGD3ZDHmOnd5SKENc4gUTd1ViCMCtygLGV0Am/k1Qg8xnJIuuFOeqnwBVt8bbg3TgpO+FWrZWBNVbXUozyZbDk2BWZq5Xc0RpZjhx1NRsGqqggF8sPYTE7/GtD6cHS0VCaUKJcPUsHXeFhFg/ADhxf45Y2rcqp+iPtWWw6jhzoBq3diyOMDIejkmvhLXUo1uJasMj3AkMiDjLVVX6ym5W0j1pW3Z49I2JIl2lr+ao+3hbLX54QTXzX9Hjtn87ojJQ6ELLwIka5SYa4nlRfaI5huznNBUp8dyq7m3BysxkRY+z5Zp3VCVZz22c14pL77znjhTRypQu6W8VRCsbO5qhY/JxlsWLP0d+DEpllUwE2PaO8J2swQaCyOUlBvmO0NW1WwM++ZtgUBpvna0KJJwervBEmcD6vL+MHswANbxFF8VoAek213HCFPrTGyooD7lfbXidlMzdr/Zj03tXncQFmZ3wemhoalItLMpMIEpSj3MOv1iggLCfAUJnIoVELwvmJXZ6/xhWZ2QXg7/kQC/PqtdnLKcB6ikCOgYWDeEqJBM8v/4wlbstp1OV1ojJYUTPz+E5IvbMD/nDgvgwFD+JuoY0RWKgmFfMECtjfoAPLy0YxIidjPoqtYDCODdwCaGTn5lc1E+ISJJuWkCFBtDNV1GqD8bMYMeIkLAInVi/ktxx0Ft/QW0Dls081/2wWkvW0PLqK0l9dp2IEB0ax/t6poNjRWTRCyDMXxnYVlPMjt"
-    },
-    {
-     "jenis": "terkait",
-     "media": "Kantor Berita Kemanusiaan",
-     "judul": "Waspada Cuaca Ekstrem, BMKG Prakirakan Hujan Lebat hingga 14 Desember",
-     "url": "https://www.kbknews.id/waspada-cuaca-ekstrem-bmkg-prakirakan-hujan-lebat-hingga-14-desember/",
-     "teks_terkunci": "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"
-    }
-   ]
-  },
-  {
-   "id": "5da4f61fe066",
-   "tema": "Kota Bogor",
-   "peringkat": 2,
-   "label": "Kelurahan · Ciluar · Sampah · Pilah",
-   "skor": 12.9,
-   "ringkasan": "Isu ini dibahas dalam 5 berita dari 4 sumber pada 11 Dec 2026. Inti pemberitaan: “Kelurahan Ciluar Hadirkan Inovasi Dasawisma Peduli Sampah, Ajak Warga Pilah Sampah dari Rumah”. Topik yang sering muncul: ciluar, kelurahan, sampah, pilah, dasawisma.",
-   "judul_utama": "Kelurahan Ciluar Hadirkan Inovasi Dasawisma Peduli Sampah, Ajak Warga Pilah Sampah dari Rumah",
-   "kata_kunci": [
-    "ciluar",
-    "kelurahan",
-    "sampah",
-    "pilah",
-    "dasawisma",
-    "peduli"
-   ],
-   "sorotan": [
-    "Kelurahan Ciluar Gagas Gerakan Dasawisma Peduli Sampah (Bogor24Update)",
-    "Dorong Kebiasaan Pilah Sampah dari Rumah Tangga, Kelurahan Ciluar Libatkan Kader PKK Lewat Program Baru (Liputan Bogor)",
-    "Musrenbang, Kelurahan Ciluar Usulkan Pembangunan Jalan R2 Cibuluh ke Ciluar (RASIOO.id)"
-   ],
-   "sumber": [
-    {
-     "judul": "Dorong Kebiasaan Pilah Sampah dari Rumah Tangga, Kelurahan Ciluar Libatkan Kader PKK Lewat Program Baru",
-     "tautan": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSlpHMkNuMm41bW9NNzY0WENSRWhjWUV2OC1TTHJKVHZQTWl0OGNDOTRsS2RYbFdFXzNUN0QxYWFTaWx6ZVNhWjQ2cjlBdXpFa1g1dVd4bEhIeTRhYThZbmJjSXUwVWlpVmxJakoxMGVTaDFuMmEwalZQdlpPdFloY3J6UzdIelNqWXVLOENibDdSVERiSEwtcHk3NFB5UUtsZ1dmSTJ2X2Z0OFRyMUp0V2U1SFRBRzR0dlU1VjBVMDBjYjlCT21mV3pDeHI?oc=5",
-     "media": "Liputan Bogor",
-     "platform": "Google News",
-     "terbit": "2026-12-11T20:50+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Kelurahan Ciluar Gagas Gerakan Dasawisma Peduli Sampah",
-     "tautan": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcmdCV1dRUVZCQjQ1N2FzbW50ckNfWUQweXhvb2hZakVZa2o4cHlXeWxBYVNzSjJ5YmZGWTFTWFZENFFlYXN4a3BlVVdaV3o1QmdHc1dhUUJPdGpqTkQyNktCMk4yYk5La1Vnb1JjZFQ5Ny0tYVJod1p2UDNrck4xUWZ0T1hCTFk?oc=5",
-     "media": "Bogor24Update",
-     "platform": "Google News",
-     "terbit": "2026-12-11T19:34+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Kelurahan Ciluar Hadirkan Inovasi Dasawisma Peduli Sampah, Ajak Warga Pilah Sampah dari Rumah",
-     "tautan": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbHB5eDY2UUhHUFdkdlZhcTFVeDVqM1J1c1c0RlNIMC1feGZhSmVhWlduNnFlZmdxc0pjQnF5amNCb2lsb1l3cUQtLS1JY2FVTHBLOVZ5V2NxdXVqNDdmR2h5YkNheTNBbkVIRTVjY1Rld3l3TVlNVGJoQmQ3X1Q0OGVZcUVzOWFsY0w5NzlHam1OQU5sZl84V05nN3I5RjduTnV4NDdoWVYyS3JGVlJoRTZuMC1Tcnc?oc=5",
-     "media": "Bogor-Kita.com",
-     "platform": "Google News",
-     "terbit": "2026-12-11T19:23+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Musrenbang, Kelurahan Ciluar Usulkan Pembangunan Jalan R2 Cibuluh ke Ciluar",
-     "tautan": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOEtzdDVrdDlLMF9veHNpWGNGRllzcXdlRDNsWTFRcm14WlFuUnVIWkhBbFF6YXRWamFiTzFZR25QRDJLNHdIajBNTHRoeDJ1OWVXWDByTDhFTXhTUW1PempLOFh6ZE9yR0xMcmpwU0R0XzFwMEgzTXU2a1hMR0htMlpQeTZuMUlvYnBpWElOdVQtWW1zZTc5YWNJOHlFem5LcDc1UTlqQQ?oc=5",
-     "media": "RASIOO.id",
-     "platform": "Google News",
-     "terbit": "2026-12-11T17:57+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Hadiri Musrenbang Kelurahan Ciluar, Abdul Rosyid Kawal Usulan Pembangunan Infrastruktur",
-     "tautan": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGdTNWpOWE9EckxXRWRQRllGazdNdXQ1X2NYZVc1RXJBTUJCb0VCN19ZbnZRWkNoWEdKXzE4aU1pbVJEaDhMN042NUJ3c3dESXh6WkpOYUdVdVpvQ2dYTndvWTNDZ05zQ2Rhdnc4NW1mcVM4TTFoaXBPYVdHMDhTQW52bGs0YURaQnNTLVEzVHE5QXIzdmhUUDQ3Qmd2UlJnTG9peE1YY1V6aUs2T2NN?oc=5",
-     "media": "Bogor-Kita.com",
-     "platform": "Google News",
-     "terbit": "2026-12-11T16:58+07:00",
-     "cuplikan": ""
-    }
-   ],
-   "artikel": [
-    {
-     "jenis": "sumber",
-     "media": "Liputan Bogor",
-     "judul": "Dorong Kebiasaan Pilah Sampah dari Rumah Tangga, Kelurahan Ciluar Libatkan Kader PKK Lewat Program Baru",
-     "url": "https://www.liputanbogor.com/dorong-kebiasaan-pilah-sampah-dari-rumah-tangga-kelurahan-ciluar-libatkan-kader-pkk-lewat-program-baru/",
-     "teks_terkunci": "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"
-    },
-    {
-     "jenis": "sumber",
-     "media": "Bogor-Kita.com",
-     "judul": "Kelurahan Ciluar Hadirkan Inovasi Dasawisma Peduli Sampah, Ajak Warga Pilah Sampah dari Rumah",
-     "url": "https://bogor-kita.com/kelurahan-ciluar-hadirkan-inovasi-dasawisma-peduli-sampah-ajak-warga-pilah-sampah-dari-rumah/",
-     "teks_terkunci": "QHBQ7i1To6IFjVFezEA1VwrYK+yUKC0W1SWlf6mLgrWMH8lwxKFhQcKQIlhzkY5Emkrj8dosMpyvZUn8DwSjFAtycoe6LJ2bT8iC9CsQLG8q6T6qoOBC7g38uVHmlY4fbDl2sWbpBnZEHZ5Q6BGgbrkx3yPvTEHjP9eA2QY5AMI7TD0KUZJYfT7nB+rT71LegP/Nr8N8YlrzDHdQzABUk+bw3+Sc3bS0rlm+JW8ROSG6ZAfUrf3pBN5j5tT9rO1oIg41BgvxWY65kaTgtH4WAy1AY5sXLh7MMYPS2pTlC1rgI0cklHF2kqDsvgRnSzIjIn2FflAJCETzLF+gB7sC38LtgxweflFGb3Wlg7KAYtrqtfWOw4FbeU3ETauYSqli4nnfa26lGB/uYMIFeFeh67aRYU3WlFsdIgLcEBv/fE2XaabpQcb72AgXpUeAiCX0wzSBzXH8h03PUJ1me1CkRjOaCkFyBQmnP94J5gN12ALchoNbYvvzSSlVVvPK9S2h+xLW+O21Nb8m1GBEJOtY63R3jCDQAgcgjoaDRcCUusTNWMvb3YKALKz5uMNIyOQLivv7BJ0TYDJmxmaEA9UMoTkWRHp580GT+EcCwlXowFIuqOYWU+nLjJJ6C8s9+pNHcn21Y8pWklunDHLvt+R4WOID/6EldxrZK2btZ/hUTKHzUrAGtG5VJ3SG6hvl3R+XSkg74fTRiGDQj/+O2lF1lhZlVS9yJfbo6LMA9Alqgmu7QsYffKn3KkTuwXmDE/eyS95ql7mcSW39Gzva2KK6EFQqa/0dqQlS/XQXDLuGpBbur0msC0+H1dbcKYGtM5D3vIb27Fkilr+PuYMqoOOA3m1y6MUFKNr419ut/k90ElBlhn2Bip//a/VtMKkQ8jbdRZdfFI91xgPNjReZypZ660JOlD+DvYyNcPbeXZUOVMhHtGQhm8sSBc+FthKImtUYTebVR8JUPymNx3457pnjRN/xaY8umQ3H9Pe5tF0YvynG5PSp1a2t9klOJiDTLNENmg/o7n8TSu4j7g2nr8ZG9jd+bWfGrooKwjXjbhnNoYbpViNfQLKoF3z68+Ro2D1FgUNo6h3bPyYeYM9ZnkcpbuCxsgLnu12bxDW4GuDaRye0Hl4c5L36tFYM06XQOzpgijUD66rFQ7s0PFTKMJQGJOx5GN2O5sTWMNN/uvpAyWX6Lyhx0pR1o/cTlVzq+6wTOqPww54+mKH2TweuWtbg25NnlD5PAqgbv7JHVfkud4RY2kVTZnjQThbWvUjxjurgUyZPHhhdVwqIVZcY19dar6vWpFyllD1XTCZ6ZFyRvPtPI1122axvnApsXLCRHobRQV8O+/4/KMFBg75cwCkjkW9Ya3ouebp7gBSmG+JT6FlA/sTad20RXB5lfRGGz92QWHaUmS6qxgGxsExdNKjka4Wp9xJHab2j4bcqTh1aAE6bhE3n/xnZJviHfFlHEhwUuzj+JTC4zGd2upiv+fyJcArBG+9udjw91ze7xNogZlTnxz3KW/8Dqi7MGZb8Oeorzb6Zv0mF31KOrGLyUE6/g6/csGzffIr6tyHeLzcjJu2dasflttkRdhLeIxMzDSsZV7gBSiAW8h37ix2XWGiuJdcLuJUVI3Ojl1udWixHryqmr9Usjoiuo/SFrXer3B9lxZoukFDkvpy7UdlgIqfoRdcmXI69hhAKnnfQ+m8LA83BYjgiabfH31d7EAa0GL9yIxhGQ/kRAevVOllqY/V8+0cFI3oWh0M3fBGckgW9V5S2Gi4h5AVrpHpvrHntNXXd8zgIaSlqYV40yaluI6/EECXw+y9mhlXaEQEfuaHfd9LzKXyD7B/bYAU/1qS41Kbv9N+olGm/FkOjCjyN7QTQYp9jiIN4DUS+r+uQtwKoZJpd0sM1oj9XNOMOFK3Wba4m/DcbU7Tm20a9wN+75TFZd1eZ8mdn0Gl4ijUMyChdbvM9hameATP4yuEj+rfvup8coadwrcaszM9pmXwC3/KTCThh3QumLHuF/lqL/D7uudT7PbBieAYk4k5em8wbDFXxVh3yrCGIP+zciILB+xiFNzLimKCv88wJonNYbkFOwW/sRVP5EWW+f31xT9t7NUaENQHqxwRXHJjqFwVk0+Y/DtdCMe0oLzB47mDbdzWAfDWRrz8kX+C+L0m5Bl8SwEw6hP657s/4A8LuudfZhcUaxj7XziqP1cUfmTyVvVnhVckSWHe1MfQKKmGok0FpnHnaykEUVK4Jq4iGT7vW2ChZ/MHPd1fDKWWJKQW2FElaZRwwlDJtTPEMj+cUTJNVjqqRuezk/COELQyCRUiOQi7M8hcQZXOLG2Uz66Vgg41T1DIhlXL9WszIsadeB39fhhNA+JSqRQ3pPf7J9R6ElHxyU5RGfnr39yHlPhn6loj7baqGLi+NYft5fjFr6w=="
-    },
-    {
-     "jenis": "sumber",
-     "media": "RASIOO.id",
-     "judul": "Musrenbang, Kelurahan Ciluar Usulkan Pembangunan Jalan R2 Cibuluh ke Ciluar",
-     "url": "https://rasioo.id/2026/12/11/musrenbang-kelurahan-ciluar-usulkan-pembangunan-jalan-r2-cibuluh-ke-ciluar/",
-     "teks_terkunci": "96RxUYBwtsgqP/mA016c/j2VNR01218SRQlvMWvzGqEFyRGLPlNnfDOipHlUIIgSInOVYO+9g+nOVcZLfzEvalgAopiAgHCQaOhfD+KTIw2yyICYMwPT9veGJ8X9TvuzZrcn9sLk0Qx21iai9ntRijCZe7yYPoHi32Iwb7z1GDu/QpNDqA67slWvQ4mDTE2diml4YQ/VywOWUBYeTFvbQa3a5gLRRF4qe0r/7n/zFsuv6RObiTlNSGv60avUICdYqyXTB3xm+2E3/5UkB1iYLOJ5Hi759C+VqJia/L2+vpLqYTQkz7wotK6RkRqCivRAi6Bh5/MSei3MUbb1nDGyBqaNJzqU0am3ijt/UlblxB361DvCTYeDidc/NVxW2cBy1gA0w2ZyszumKCeqLBf0dEZHWKWsqHHOzs4/7GhU45oeLyx2AmcuXrd7BetYIdBLFhyGoH5I9hAQlNpB839L1NHpDN4+w7OluX3AONNzwfi56df2Zq6pfgOE67m63g+bEw+lXUCQAd5ZZecSDSJfsjZV"
-    },
-    {
-     "jenis": "terkait",
-     "media": "klikbogor.id",
-     "judul": "Dewan Abdul Rosyid Dorong Sodetan Kali Ciparigi hingga Jalan R2 Jadi Prioritas 2027",
-     "url": "https://klikbogor.id/dewan-abdul-rosyid-dorong-sodetan-kali-ciparigi-hingga-jalan-r2-jadi-prioritas-2027/",
-     "teks_terkunci": "sMMPMdmCk6jIh615jfj+5NPEy42k5LMOhvOM0iHLUChE+WyMoFgh/QGp2MvvPdTSQnitCH61kfky6M56y5GlW5EHdBwkNYTIE1gxEOuYDdl0dnBBIjkloO2gTFZVToSDXJ0AK9yk7i0xil2/D7iMr3QU07V3xl6xfsHz+4Go0fRzQurH2XYUXeefBsouxEvb/qgt3EX0gUtlmu4PcI92Sl9B4FY8nvArDf3WyBBR6+EOpZDd5Hw2T0lTuVO4Q5V3fmchOc0M3rjYGrY3+8cobffru/dYUKlj4gAmY/4TG8wPdENoz2trYIKt54RwEf2NKS7jqw8hZpvVOPxp/FQAZg85hp034gwuHIkW0CSzUPLXIZ9ORv7TeVkgAAyKkbn4EzidFU6kW/qVKwX0VlDx/axREyQaQ6yZd55IzIhWTmA61f3PuIkX/Bsai137AqMW+FClOlDRCjp8QvkLhxh4C6LqjRfp7rf8SM+UCatBqVRCz7e8CWdaljm24rkC40pJr2nfwgKyc3lhll+nu4q2rUyec0oDDa/Iu6odNV2P+Vc9Iw8Bf72KdAW+h8C/uQ2I9OOzt1xU+FV+5R09Z7su8QSkH5VC5qV58aF8OJtEe7fUOhx7uD20zRLY4CjO+huU3g1ZKLyozpd+HfoYkksj6ghR4DeaSxQStfOgDCGSVeXTr28vTERMZsG+e3S9X1sGqcoI/c6rjoN3ZLbNg5OA7DpN5bIf6cNyBFhQ2ZXXeLjzAHnF9O2oPMHP0QAvgMGNq+hPJoUhisuKNJ18SABiv84+7rJcdt+LAAfDm8SAUXeqpPcJ8tD9EJjoGZg1ETyqAzxWtvYt7+NROX++IQeb/iBs+e0Qi9U8KeI43AX0uP2YeXh1GXiyLKjCUAWwn832FIk3/VEeKb9Edztu+KXroS25RLMuxesmQ6x/1Tq79WyGu8KGKC2lZzGUHjVnauaJ0AueV55KPR/MURRIoHp5zQbukLyB+7IFwHFWBSbVEu62/8bki6xPNRzDtI+5xdn0WM468MXS4C1NCGUT6UEbJsH/fxUe9/PQsEZOiuJxBgPDU//jRBMCkw0VaxLcVI0t3Z6S6lkQeKvMbDEc5VCQV7w9mNCk31fWRGni0MIaLxj7gaKEijKlWNmVgtV+wMLP9ju0Og1IHG8PYk7fK0piZUufA9ACoxM6LdkxsaW3KpxBjFEQ/m96a955Xc+QC6WRjoG7nR6Be8QpyhC3iBZji7l0x0rgZ+pCohuoCQ1W9ZI8RVCARc13X+xlO+eLC4qxW3IXNyeRCDUi0NAlyWt7z4TWBEeZDMd27l5u7oFvUTRdPSXPzyIoUHmYFvzHJ6P7xT40DRhihUT/hQFgEkPX6iV+QK/B575ZrX57zfEad3pTQv4Q/w5i/Ix10P0NYnTRBFvf/n8+zxy49WPAFcMi31Gu2qlj09DvWKIYWJBLtqcERagrOiYgcGYjhT02EGnGX64Hr6j8yKSCGHYMP0I5xQs9w5rr/TedpyXODCWgZ05wkQCH8OGavVsrP8pppjgELq92aAdfCcz6MJVzuvaCgmm1afI2ZGl/4vIWIYVSLO7mbVoXpjLEgbTxGgyn+qSZflzc4VSzkW8iaMT+52RLTTBVHDvSb7bC4KosEfFyoPPLOKQT3ihnq7lwQi5UqVaa6uLDLvO8uQcIfERBs64Oey6mHRavJQQVOaEPyRlKNfBV3mZo28/r9ndtIcJM7K/hbayQ7kF528WyTrjt2IYCiwR4xniFiXdDxjpebzY+4YH53W4K4QhRic6O5avUTfJtPd0NovJEuZLQdWW2WknNFC0r2EaRU/llG10FD8rbcLnIGKXrnmbHBldrmJl5BMCP56j0in8biueN0/Ay+/2jW94HusWxEH5JyLHjioIITB8KJ4/sHAys9342285wK9JrSWa1ezAYFhFVF4jE8UDd0RAEmWChVmdU5vZ4ON+hEg74t0Fqiu83bOhoD714IprCLy2M31urn4BPTADk8vGNt36R5bXno8yEhBlyhDtZaE1j2sEQjAIO+FESaBOSJJBtE47fC39qduJKi6hfCs32p+yM+ox5MK8sJ1b2nzrecnseUi/n4BfHV36zSJh7Cf0fa/+UfZe5hKGa2tweehYbg1zF7xXw2eTtcFtHW2vDaYY5IERPLmJQpTzkMMD5FJgUQGxiuqZkYvp4/RcMZB/JdglC3gAzRgYDP3aMZk8yMt4nraRjX4SC3tKM3MMFkbiyTO/+mTYB4YlQHV9PG+xhukMQb9ge8vZihvvbpBcmKSKOia4="
-    }
-   ]
-  },
-  {
    "id": "2f6d48dbe15e",
    "tema": "Kota Bogor",
-   "peringkat": 3,
+   "peringkat": 1,
    "label": "Kios · Inflasi · Jelang · Nataru",
    "skor": 11.8,
    "ringkasan": "Isu ini dibahas dalam 4 berita dari 4 sumber pada 11 Dec 2026. Inti pemberitaan: “Jelang Nataru, Pemkot Bogor dan BI Hadirkan Kios Inflasi di Pasar Jambu Dua”. Topik yang sering muncul: kios, inflasi, jelang, nataru, jambu.",
@@ -252,35 +64,35 @@
      "media": "ANTARA News Jambi",
      "judul": "Kota Bogor perkuat pasokan pangan jelang Nataru lewat \"Kios Inflasi\"",
      "url": "https://jambi.antaranews.com/video/5915559/kota-bogor-perkuat-pasokan-pangan-jelang-nataru-lewat-quotkios-inflasiquot",
-     "teks_terkunci": "eIngdPdGaPT78Tlmhl8OY3u+sVkbss9lOz1rirq/z/ujyhqYhKbosomGZF1gNsX7KX6sZi0OSCoriJy/0kqFY8aLrVI9DVqxNGG+AIfBGbo/NDKqiHYA0xI76v1p20TqsQqNOvVJsBzwau3IwEFx1pRjUgzG8g+0rm3zsvRO5z80cT6BNfTdMNmka9GCGa3/c29AVBQ/a9h/xM/bkq+KTeTtrpm6kYDHB3TZZWBmBBS6liMpH6G8IbEwk9A1tAujRo2yDu3Tg6OC/inTBVrTZV+hcKyN8+DJf/F4IiRwv5GpZZT+CZWSMD1FHXeDztEDNGs4AJ2e5uk5r+N3sz1bXpvz3BMe8UvhdLLA/a49AYu5kJHPNDWe3eI5YyPk58tl0kb000H0zfIBKYqhcGqeSVxnv/qqJ4qSjLLbmYl+BwK52d2m2vI8TE5fJC3VvZIxNrFzasglsdUMlAnS0vqK0Nw9O8gELPPN6pk1q2tIHnf/Cmzr4Xf56mZ92RyiC88ks7Bp8UAMFbrFTlUt18Bikf/D9EJIKBgKib0cAahmRLSCoPjc6+RM5g8z2Yg/qI9Vyrf6fYslGjQsKLUslnxfpQ=="
+     "teks_terkunci": "vY3FHdvQBCaM36WlOXqgWFOXYI5gQwezHk6HTGL8TqCYKcpt3LlMxeGSrUVmrC/lNXtrN++M3zIVtcJFPNvDBqmc9z3w6f6sEolzU8lnwVLWoXR5jYZB0+Muub8YYz4JTmK18HiihtB23su31yhHIjZ1+N4TdEtRLu9Dyd4P9NxFPnfwETSRcw2aUqvSb07AfsUac+9aWCDsZKCFcieChMfFkHJ5qkJRtw5xnVc39HrryTAvHnqA9MwJ7d7M0YH3JPJulfiSAZSj37ToGPWbGuv8yI1/Jt1M9FeXh+o2hbgIaHI13sRoK/V0N867Qt7tsIO/E6l0+Z/3BkRWzAg8pqtd3/eL0Q34aEEuix7l07wAxFrPHkLuNZGf75fSQ1DtbJ5/NP2/9IwRP3IIuwTnsAF8lKiFad2+3cj5RU5iAeJU0TgmM9yHCnFbhGyry5ayjqV5ZbmXUaiiPCENBnaQ+DG0ukdTMcJj6wj2LChAblt7B4AMBm2VufyZfm2/3HZ2CBKRJMlx0T7lL5DUqIR5Ooq7s0Xxq0Ta/TMnW1n8O1EUFaQbIzy2FHDyFp2amCioRPRlu0WM1LtQglM82CgHxA=="
     },
     {
      "jenis": "sumber",
      "media": "Bogor24Update",
      "judul": "Jelang Nataru, Pemkot Bogor dan BI Hadirkan Kios Inflasi di Pasar Jambu Dua",
      "url": "https://bogor24update.id/jelang-nataru-pemkot-bogor-dan-bi-hadirkan-kios-inflasi-di-pasar-jambu-dua/",
-     "teks_terkunci": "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"
+     "teks_terkunci": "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"
     },
     {
      "jenis": "terkait",
      "media": "klikbogor.id",
      "judul": "Jelang Nataru, Kios Inflasi Hadir di Pasar Jambu Dua",
      "url": "https://klikbogor.id/jelang-nataru-kios-inflasi-hadir-di-pasar-jambu-dua/",
-     "teks_terkunci": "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"
+     "teks_terkunci": "emEtjq3KGMocxKJkDEkWSwmsgc8lrVx7o5e5NMOcS5ebSJb/EUX7TZkiudp4QSw/UN8ABasMVKxLeKkZd6fnmPjtPdQvvLio8JGO1PsJfRtHj1mcakW+RXc1C2UdMrJIq7WzT7JIauk8mp3/UIhR8XjUTVXGqBzdbrxeT4+gVZ2wlBmuSS24wa7j+/AGa/1Si0OGmdqBEtkWJ+UXB0BA+ca636RiHI9h7KGQiYQFW7zDEhIu/LyACGO46du5VUVBccS6xsPzjXzrMEBeolm6rEvL7c5tsdWtWaIO0kD2+fICXjnWoofhPyUxeJq4Zek2vqaZ7r2jbEwdL0TothPhND7THMwOmobb9e20C5F44mW1kkH6otm++HUQtF+oRi8njBAL8UAqnGModGn9TIR4AjugmSwq4g9nGykRm7VETRzmCOf3KMoyPtoMEoBNl2JJnK0N4Pm78OXY8NBXaRIhsrFXtc2iWvdEigYSWXKntNTjksJGYFspX0eP1hB+qxGupftqKaUTru4uzMwEPqxnaQKehrBCov08Z5zGRlzHv5VIupfjUff1LY1oQeII1BABlwdpMcq83QLRRI+x37O6Q5z3Mt/N/M6D6UZN50cQmJ3tkj0/BW1KOHcKtImne2xQIicrbXkWE1OmIelOTjn6aPGUgqg8UFYnsJrxEFmM4NBFErTgjG8SGJzvfy/OYL4h82LJ7mnbkM7XDH/F0Y94+3kDsTGKHil52h3k+xLsp2JMO6iQHFlphBZWxi/jCnrZAlDJjy2SjnnDwBryGgRXWnccCxKbxmPI8kA9g7Hu9QcU3kSrNelynSyS1C1A1CvfKfCIallb2Sk4aDhT5rs13aErLG9ovfV0obs9cLjQ4svyqE5YkFbcmmb2OzgnnD+YfC7EuIp2uSwhtIrgAAXXXrQCqS9ToWEOFsuOdQSJDFoucygqtcOrDcyrxiiUHYKvrmnW4Pm213lbE5eikV+0uxGR1tykfnilY9CUeE2YmrtG7XXcM6NGcAkxkOCpcaE5gXrjixhpEdeCpSvQK5P/2fJ8vmy1guHZPimRw/8+S/ikKJBs3YF6SKdEKjIuqg0qYWoiYzFumZ0xyP0+airlzSTE9gn8A89BDM+LV5C5R1VBAoOPcwcqR6/b5qYyrAZcwlxM1U7ZdEvQg/U6V1rwGVFhZzbtDoqQ9TxR5ScYH9JqJfL+oM60yiUGurcwi5A4k6mm2VvfHga2X/NoBxQ9rZ0/ZACHlV3j2uHpAnit5WfChd8V8W2rv0Cg9fS98lVNQAHhDnbZn/7EctG7yY2qhrB+HMhVpUnKj2VjiFu7heZ+MeGcrVTDnRMaerE2iLc3E5bPtDGOX78PWpP5gCmI/xblRHeivxMkBr/QcQR8uxembuw2WNfTMddmMKav9BdOkF3TRfNGT6LeOyy2qE5FTRqsNPqrrdrIp8ysmQD5cArYkuXoLcvk9t3EnQlE/TR4sU8Dnb+H4CXE+ttDWQDnQtHUOOILwhRD9v0HPVTPoo/4Jp2wOLTztXXrSdNhXU9Q16aq1T3HD7Wboq+azZXWd19almmMona3Lh7Xl5OO9vgrWqxZ2p60vVVI1l+mAZHjsiMSJdIKAshBrNptKi4iSODYboENcTlLsHe39QKpkw2yjnR5H0GUFwmTMxx/CtgmAlFYiWBeJA1zY28TYW6lffRkBGX7NpmWrJNxeN7g9j43cdyJmiXFNhv/THdj9yhtBukM7A+FSx+FeOBbUyPmCMF2OAanuydphy0dKpiZeIyMTb1w9NCiEDt2+55MZZPje7X2GYM8gdOYp2k+xXQbwtLt3Jakd6vbmLrVQ/279Uj6UGAaJ7vwXXEt9WoiPmwO46PonJZ9oVUWBHaw6rcwdlmUAJQQ6kwOywSEs+//6mJTNyqQqH6cpZ4UtnykDVSdgP30P6yLMdtghYk70yb+8pYSBsI9VmPVf2J+AfwKWDieaBK9yKVtk8LhccsnMNIRqpRK/4uhQxeTfvM3fkQAYfivDAvXqKCYgwgNeYztyrks2RalKBCwooPXFL9jfWhdq/puhADOQtzxkGL8P8imNdRAZVp9jLhHFgbEr8GBgCpUkeplLSF9VjLKNAxdK4FLGwR0HxqUdTfGgK+vesQrTccQCTKsItAShF+CBxkCvYC+7G/hHnyZ3xCL5pCawY3JOk6ItXiQdGwQ1nDGye/DhG0CdRrxUgAwobpBnqil8jGMPG5khDDo6TQz28PQxvZYcJWX8HSjla18ac62U+P+7x6t0Kkq9vyYLMBCxF8RkOAJPAOaGCtqX+1sd5xde2PhIQ8z3pofFjoQqU4pISLbxcT4tlW5swtQMEEjlue492lXGbXo8MWmTG7/UNaq/gQsI0z78eNBKY0iod5Lqm1GPNTodCOSsdp1KbPcpAPUnh6T6MxoDEcF/Y1n7OW+PaDnMxo7URVUpKzarB1Wr3uBXaDso6u2YngyF8fxvO/VhR6WHxbJzXA="
     },
     {
      "jenis": "terkait",
      "media": "Bogor Update",
      "judul": "Jelang Nataru, Pemkot Bogor Buka Kios Inflasi, Harga Sembako Dijual 5-10 Persen Lebih Murah",
      "url": "https://www.bogorupdate.com/2026/12/10/jelang-nataru-pemkot-bogor-buka-kios-inflasi-harga-sembako-dijual-5-10-persen-lebih-murah/",
-     "teks_terkunci": "3SbcsNKCnavCsaNlDvHC8z+79pfH3sbCaPLPJbrkcIgxjlpiFpErPfCaol4idJy73htr9+4f/5SxSYvH6hh03g9EpEbBcjhlf7INLA6HkJ5IWMx+2fikh4yq1hAS+6lchrJdKfTx12XSYXbakY6TN+IjL6QY8MYH1WZUwp0MvbhoTsUhmjQueBKIgmgKqQtFbJxfBG/xSpfa4F7SoIA09qUqh9vU2VLR7Lf8W/068ernzvPuc+0ht/igGJJ4jCzuyJVeZxX8xPuP53lh/LGw5LVOQrET0ZiQBVsv5jwSmplHlf6eNC/6aE+AiDuQZAUE16TxZLXTt9EBeaySmoFzSY/KFA2gRjD5R4zKK4bKljX0lc9gkD+sqDpJd58101C7z87KQ4qh/fIXCVKfdFtqyULDRioMybVABLHSozP6kHeuyPjRz31dEKevQB/XrtEyMELjCabRBhiSxQj+3Y3GO2ca1CH1U5BPjVPp+O/FFuXYNo5++Wi95UTfo/joi4e/COqIgfekGytqDzIqTjB7PQFJsKqhzhILXpq6TeUGap6v8PxBclxkw2pE5vTP7OaojhnBQBgIwo+XZ0T7VyAVGxktKM0IXjHnNHvrSHubbzxRRwjFG1qPZO8HJXu5MHFrl0J3Yk6OpOMotkH9xzT1qYWTwUHD9qNPL7n9o9I6B44PxQwdSjqOEh/v3nbSOMooXidY8iLN7cGWXYLZjVgTIMHPNTap4C61Kg=="
+     "teks_terkunci": "CrDot44A3L72gpYVvlqqIF1KnpHeHQ6cz4A7CiQwGX0+r5HOWuf9A5uU42fSVmEnSOTRu7pPhhCafJa1of1rexYqwfp5KwbG0LwId9cQDGhAsRNQ1+35KQYn1HmFRXfym2liOGuHVSXivaBLjqja/KhbmkXKtWG0o1eMhxKWrCBEcDkQOgE4CmQeAHIzipaSoVueuobE2wcsuDxA9aI3EosacTGc43tP3un7mhItiKt7e8/WhrOvGT9WLdgSc+0ARbTaD2rxwFtS0oeyRnWy+0fQ4T1Qoto33h3s7/vhry/tLSAtveEBMXYjrKJjHflqhz4vAmhIuQKYbhCimdUCmT2gb04BjUaODvEFW93OR0Jyjj4SYaJBpg01vexet8lNhLHt5u/RrFC6C7pSsv6pTgd2kH3/1N/X3SWNkdwI3ubWEVLYmLvPaZsWJbI9iFXeM94Hq3AHRCpgzcJMb12OzWu7DPzEIYb7v0UTpU21OvS3lVfjrL1KBpc/Ix6cyZr8FZmMexrUoHdKyHdEgnqSMfqOFcVoA2rvJ2XYskaPGcNHIZ63kBllqywUc6GQoUr1Xs2EAFqaHyKEtk+w312WN2W9soquMjoTPrSyL07tFN2QOX+30di8UDua5EBSbaKHn8sq/3a0oDwcP+9t8vWIEwmez1ocXpSMrQ3Miqei0XPjBC4p2bXK0LLLgLIHoeWkQFKHMwtM9Ru/6AjRsI19AYss54T1DgVXJg=="
     }
    ]
   },
   {
    "id": "b2f23f9ae66f",
    "tema": "Kota Bogor",
-   "peringkat": 4,
+   "peringkat": 2,
    "label": "Perbaiki · Lampu · Damkar · Dievakuasi",
    "skor": 11.4,
    "ringkasan": "Isu ini dibahas dalam 4 berita dari 4 sumber pada 11 Dec 2026. Inti pemberitaan: “Jatuh Saat Perbaiki Lampu Rumah, Pria di Bogor Dievakuasi Damkar”. Topik yang sering muncul: lampu, damkar, perbaiki, dievakuasi, pria.",
@@ -294,6 +106,7 @@
     "injak"
    ],
    "sorotan": [
+    "Salah Injak Tangga Saat Perbaiki Lampu, Pria di Bogor Barat Dievakuasi Damkar (Inilahkoran.id)",
     "Damkar Bogor Evakuasi Pria yang Terjatuh Saat Perbaiki Lampu (شبكة تواصل الإخبارية)",
     "Kaki Patah Saat Pasang Lampu di Lantai Dua, Warga Bogor Dievakuasi Dramatis oleh Damkar (Radar Bogor)"
    ],
@@ -334,33 +147,96 @@
    "artikel": [
     {
      "jenis": "sumber",
-     "media": "detikNews",
-     "judul": "Jatuh Saat Perbaiki Lampu Rumah, Pria di Bogor Dievakuasi Damkar",
-     "url": "https://news.detik.com/berita/d-8793124/jatuh-saat-perbaiki-lampu-rumah-pria-di-bogor-dievakuasi-damkar",
-     "teks_terkunci": "ppk+v7sEJqhSgL6fzHQy2Ic+5Aws47IwwFEROJ0FE+AyMEs4Y/mADweTlOLS54AfTad0cNV4MlGytgpZp8W1Fu8piviTUzO52f+ASJizRp+iI1oeiNmzBLuymrRNenf8heQbtNaI6IxVxQp3+VTzPR8s21VhOS+uMsCHWEGKLJUPpjXb5nJn1aLVhScLI4vBpon177Ng3X+yVlVAdcELdlYWY349tSWVWv+OyQpmdTk8O7CearcgG4qC+s3fdcheCuZoAw5PjA5E2l5dqXoSU4Dx1jmsw7O6kkjbikAYYyJ7NCFzXuU3c0apnTZNoRrnmULX53qqZeSK1t74ae7DqTJJWvJIgwkTnBA/B+Hq4E8vE5yDYqZqDWfydlyXO8r1Dd8xVrwRu2r99qq5Qf6QjBJRdw4CjMQs5+tQD1qHkJBV/lZvqp7eX+Yf3DKZ7eEubhGdWapR5QtGIKxEXaDBKYsg9VUm+rGnF4lVQgspbVjLo6jUq80LLu0q/htJVZZV37l6BFlbY7rUnCqH6d8NG9lPbGuezuoEW/0OhKArK4PE3okI28ryhHqBvEJFtqFjsgRIBM3rknca0ZNF7JvDriTaDRSHvBGv7rgRxtK5J0yGNn5z6Ze2Z57X7E2k3AoUQtAbT21m29q+dcJ3w/NZU6UcTatI+SEXuYPBaUR6CXyCNywqtvN5OoYCggmRgu4LSx61zYkrQJQDsdqnMt4lNtOSqgeqJx/3Pq0RN4hQw3EZ+cT8NMf5gowg1nYqU+vRKXJEc+I1gLgoe2yZkxCRJfQwKDnctfKjyHipo71PqWRIDvGrbh/l1NJs9Xj+lSxd+67z41zaWdbWBeyVm34TwSoqM+Gh50Qp2xHOaLACu9UOqYqMogKsnS9CmDzLDwwIoQOHCs41CeX1P+Snn47+ajIkVEXqARzUMDU3dIJXEf0763nQRcOU6PBf90crU1W0TNOjwcS1QYUyVKDiXd63ZGXJ3NRfNUV6wpj8pgx4ISDa+ji+DfMwFLjA8N+zSMbWP8OxWpq+paVTU7l2RlabyofLz6wpqUc+BvE/7pczugT/myfHAtxxjcr4zNO9KV+7UE/OPuWlVBs+BDWoWb9Go1HPc9Vi+9zFtVHuy8IIE9D88Hjl+MoDwGcVMm2m7+2gnU77Kiw/5rNmvnQmNM0qVaAAcl+l9Aee/172AbwCs42gMEGcT1ws35eGO1sg85Ov/X2G09tEkLxN6Ss4kRjkWrL8c+TIi5gLvAXLjFDDRGaR8czF+r25BX3B9/pLKyfbrV+YWQK1taX4PFYnNnUK9299mY3Rz98hURqLTKDa/4D6DcGxAuwX3xZCH176JHBOQvdV9W2RjIYb/5VE/1MkoOBDa1U3ZPnMwE9QqciiRtjh4ieqApFvLqeApP3ZzWkkJzJCqfY/2t7FFb48XRRB3HJrulWlXmS5ujm6DihH80+Q6W/Q0vMB/p6rP9bjJU8AJmZJFrnYOJlYJwhlXSgbNUMJT8KolXcswNMk5H7w4AnqNWU/DSkEZ1G75GIGrA79DIPKD7bs5Eb7muLTsPUyi2q1c5YHhTjsNMhtsEfJohFxVFs6a0U5Fa1h6sd2Cll+q+n033jYYI+opeQFZfLSVDujsj91GIwwtYRcs4ja3qxzjzm5vsnQFLLdVtom24azd6Tnhzs83cmeCcLbyNwGzcA5mQdzPMYXt3B7jHNgowD7eWhCkwZRH1UxLnOzBo0oEuA2k/o2yhi1ntqPT2Sbx3Veazt9cTBZZdfz24NnGcw5eqSHOCc7Bj831HHYQypJVUuWe02ZB0LLr5XUPnHQi0wq93nmSf0/hg=="
-    },
-    {
-     "jenis": "sumber",
      "media": "Radar Bogor",
      "judul": "Kaki Patah Saat Pasang Lampu di Lantai Dua, Warga Bogor Dievakuasi Dramatis oleh Damkar",
      "url": "https://radarbogor.jawapos.com/kota-bogor/2612110015/kaki-patah-saat-pasang-lampu-di-lantai-dua-warga-bogor-dievakuasi-dramatis-oleh-damkar",
-     "teks_terkunci": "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"
+     "teks_terkunci": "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"
     },
     {
      "jenis": "terkait",
-     "media": "impresinews.com",
-     "judul": "Antisipasi Lonjakan Wisatawan Nataru, Dishub Serang Percepat Perbaikan Lampu Jalan",
-     "url": "https://impresinews.com/antisipasi-lonjakan-wisatawan-nataru-dishub-serang-percepat-perbaikan-lampu-jalan/",
-     "teks_terkunci": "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"
+     "media": "usmtv.id",
+     "judul": "5 Fakta Lengkap Pria di Bogor Dievakuasi Damkar Usai Jatuh Perbaiki Lampu 2026",
+     "url": "https://usmtv.id/pria-di-bogor-dievakuasi-damkar-usai-jatuh-perbaiki-lampu/amp/",
+     "teks_terkunci": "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"
+    }
+   ]
+  },
+  {
+   "id": "b838db411505",
+   "tema": "Kota Bogor",
+   "peringkat": 3,
+   "label": "Prakiraan · Cuaca · Hujan · Desember",
+   "skor": 9.3,
+   "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber pada 11 Dec 2026. Inti pemberitaan: “Waspada Hujan Petir di Akhir Pekan, Simak Prakiraan Cuaca Kota Bogor Besok Sabtu 12 Desember 2026”. Topik yang sering muncul: hujan, cuaca, desember, petir, prakiraan.",
+   "judul_utama": "Waspada Hujan Petir di Akhir Pekan, Simak Prakiraan Cuaca Kota Bogor Besok Sabtu 12 Desember 2026",
+   "kata_kunci": [
+    "hujan",
+    "cuaca",
+    "desember",
+    "petir",
+    "prakiraan",
+    "sabtu"
+   ],
+   "sorotan": [
+    "Prakiraan Cuaca Jawa Barat Sabtu 12 Desember 2026, Bogor, Cianjur hingga Purwakarta Hujan Sedang (Tribunnews.com)",
+    "Cuaca Kota Bogor 11 Desember 2026: Hujan Petir Berpotensi Turun Siang Hari (NARASI TODAY)"
+   ],
+   "sumber": [
+    {
+     "judul": "Waspada Hujan Petir di Akhir Pekan, Simak Prakiraan Cuaca Kota Bogor Besok Sabtu 12 Desember 2026",
+     "tautan": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeHBRekJHQXZ4Q1d3Sk8wdzRzQmh3TXRFaTZORFdsYkdKX2dzTWN3aU9wR3VGcTNRcGlkZk44YS1pZ3FJSnVPWWhWcGJ0N1ZwTVNkc0V5eXFWcXoxbUNlOEJSQWY4S29ObWt0WEpSYTA2OUI1YXFPcTRqUm4zdVpjM2hXTHFkWFg3U0g4dy04OHYwVTVYbDIxNHkxMWhUV1M4VTNMR0NqcFplU1lXclcwZk1mMUt0VjdKdk80WUxuYVNvczQxMXY5TXJEZWxrU1RsUUdYWGJmNVZwQWc?oc=5",
+     "media": "Tribunnewsbogor.com",
+     "platform": "Google News",
+     "terbit": "2026-12-11T20:12+07:00",
+     "cuplikan": ""
+    },
+    {
+     "judul": "Prakiraan Cuaca Jawa Barat Sabtu 12 Desember 2026, Bogor, Cianjur hingga Purwakarta Hujan Sedang",
+     "tautan": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSEctaHJXWm1EdXdib3hvNmlxbG96QS1WVEtncVJNMGNJMmowbHZwWXhoSHpVSFphYW5BN1M2Rk9XWFo4Ukhrdk1Id2tQZ0JfTTVmaENicmdGN1lUTko3RkI3cm9fOUlPUzNfQVBnYThFSW1HZGUwTENfdEVDQkFTa3NPRXVpa09RMVItaENfWnZDSFhxWkQ2MFdXTy1NRVlLc2Y2X0ZzSF8zZnNmSVUycmRzd0x4T2xFSGZfVUtILW1aSmJlTUY0NV9XcjBQODlSRElxaHVjUQ?oc=5",
+     "media": "Tribunnews.com",
+     "platform": "Google News",
+     "terbit": "2026-12-11T18:58+07:00",
+     "cuplikan": ""
+    },
+    {
+     "judul": "Cuaca Kota Bogor 11 Desember 2026: Hujan Petir Berpotensi Turun Siang Hari",
+     "tautan": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcXc5LXZQekpNbExPbUZ3djBsYmZlZ3g4U2N5MC01cVZvXzE4dlIydUFtYTJyUGVzNXN5aU1BcXE5S01QVjgzbGhFLWFHdmMzVnU1U3Q4WEliNkNicmllc2pkSDBMOElJZ29Ld1FaS0JCckdTcXhIWXJCQUVOOWVZLXkwR2tkakkxMmtuX2hCOEpyWWVOdldfR0VxSnI5VTlNWDg2THM2YUlTaFZIRWc?oc=5",
+     "media": "NARASI TODAY",
+     "platform": "Google News",
+     "terbit": "2026-12-11T09:51+07:00",
+     "cuplikan": ""
+    }
+   ],
+   "artikel": [
+    {
+     "jenis": "sumber",
+     "media": "NARASI TODAY",
+     "judul": "Cuaca Kota Bogor 11 Desember 2026: Hujan Petir Berpotensi Turun Siang Hari",
+     "url": "https://narasitoday.com/2026/12/11/cuaca-kota-bogor-11-desember-2026-hujan-petir-berpotensi-turun-siang-hari/",
+     "teks_terkunci": "vEnr1OMWNkXUvjZ9xVTk87ITe+Lvr/WelhUZipqN0DRRngYT2zxO2aLL/24jPx/SuLIhosAOlfkWVKzjzZcGYcDP/q0tfP1AWG+iOYidlnw+qhWst8mJluqyHVXrXn0dpU58YgBwvw2g6c/VwCKHvN9L1qi+QyE2WaEGFzET9RM4VrA06bz6B3M1+AiufCWRKdY+UMNWA3DRBDlHPYlxXEo0PBsBC5V5om/bfaQ4GuE+SQRt1FLe3+vowRnhfSFzS5zIj/NaigrRCX2YEiu2MeasueBG1rx8B6z/zjdisvr1L/QdPZYtrxe3nbWb59u1Bqe98wryW/0qZN96o5touLZKFkU/VwPgchTxcNWfb64TOeqLiEJp6TBtL2BqKa+QqeuzGQ5iyxXLUBR/Q1nBzpNtqb3gRBcUtFBL1x2kesEvDlpD3h2J4I/0sl9TffOU1ShNKTpE7E1Lhhbi0w+KililxMkX40EDIxpm/+E0SapQsAcRqsZPdfQ9isdPUEwTZfC38+t+KsgW4J+Q4DKv+VOtBjW9zQNbXdqe2EYDEF1XgVjIDDYDaTC23e5auSCaw3xCMWgpVo8Lgc8Rc7PVSiJNfCiMzKSSoQWnpidyB9xucR6X38QQP+QGcBXO7BCBQ9rxDY6Tu38H7r3LYvXMVtRQ5kdSNUJKu7rLQs9iAfnYbP76WJeKsKMURbqCgOL2a2jjsh6uNcbuVLbcIDqhRW0CLZpsq73pJaX6X6VkowJxeuzqRjMpLxKCqblyh0CaT/vABpSkAz6IpoQ5nA4qWWNUBkvXn8WE2kVvN1GicoUR/YZ4WCZrCKcY9qeBFK3ojTyCfk65PvZBeSDzwPeUKhAz9KFO9TTz2JMkpvE02xY05x+TS9Guef4EGwa8NP8QlYYX01VOOMyzS/9ZZs+IU2PXQsTew8SzxrQq+cUfjnZIBgnz+Rec6hvZPHprt2xaUCW1Dn/ix9qfvoF8t4RHSlYBiavz//VTrSF4LIR3skWyW3f2VtFvbqf0v8LIzT2Yakis0ob74LCcPX6SQk4tlaurVQVZ/qAnswbyub1psgm+28peRYC7ecJeuO0ek6tLURITraOQS3z+nJMsKaStrOq55nfXAMLxteVyY4wXdNbK14CJUcHdTwa98K5zFecyPxivA8ZdIWhXF556K1L/iIelNu5SSXNZPjbkXvIH55KKnoMTWRMcvctNusWG0lkn1MkppWeA0q5UrKDNyS96VryCD3HVJ+HunkI7U7XQbvi1BeK496v8/GEUjukmJuLlYDvwjQO7HGfK5Q6LGT3I5MEJEVwLBGcMsgdMxmYbmmAZBDrlrD1NWUWDc1aqTey4ECL4n40Fl34eDTtYEAhgQGKVvKtjqAjSDzerctMRIEwfdT8WjS48VU9SX4Lj12lJorcmxsAoFM1F/jlXhcp87yEowzwSKQdZ/UDr0nzeNQ+F1igheaG2TEq+opp2nl/ypirZDoefEKY0sSE6xWZi3TdxZhgd8CHrDjJJhXCgwuzfbDy2WbCzBcB0eL5twaaxeJ05/mwN68A1sdWQr6cTTnKvYrYjC/64/AOu4Y7vEbg8CIE1QngZA0Cp4u621mKdGTCRx4S8kpl+RVzfXhVzD81u3eXwjPcseu7t6vbHUoa9aMtmR2bOnyKcS5J9A1aqK1t+aUs9Oj8n3zuXew1UCYKbetTUNvXyjvYhfPLG6khzhpNbyu40bvH9Wne65eLK3bw03q0oZ+67u57dgZ/kSb2aeW1oVMdVIyUeUYKfVPODgP8anX3vCefArUW9HGC2TmZOIU+odm1trCrz5tRvHGq5AZhPjtIIdmoGK4LbwN355LsCDOKskX9iXskQNwA0+9T9WvwLQrd7r6V5u83aJiN+7ayQk2XT45aHsak+7kiict0uLMaOXww51yi6H6jYiyFvfOg7NkiFGt3UT0POXi8S1O6YPMHF1xHblVEMn1DWqwHOR5xawe526f445OlWhetgJdrLQRYAbrXpHNlWNOCEW2zcihwTn+Fab+dV4Mje8a1iTY1WgwkDvmw4ZBx7msLMS7tGppeNx1KBoKbrbUqf/9pg1jheOUYtwdkPORXHCUpQriyVqU5xXPo9VnjwxdKnCdZ54g5uMLx7p9tH8rSh6JHQKJjdQuuWGEWFL0q7NvrDVs0ajCrCjQ11OAW5/qvzZ/rbUzp8uvxcUBXDev1WwNzPBJjdw7kG9L6p5FNhryCXA/2ddSKU80VtZ+LQl6rMf9rSOuMi2WnHHXmB0B3LrKoeQHXkOQkx5fe+tdY9Ip55yIzfRj4j7rUBzAm/vqRA/EeVPlcK5yF5dg=="
+    },
+    {
+     "jenis": "terkait",
+     "media": "BMKG",
+     "judul": "Prakiraan Cuaca Indonesia Sepekan Periode 1 – 7 Desember 2026: Waspada! Curah Hujan Kian Tinggi Meski Tengah El Nino",
+     "url": "https://www.bmkg.go.id/cuaca/potensi-hujan-sepekan/prakiraan-cuaca-indonesia-sepekan-periode-1-7-desember-2026-waspada-curah-hujan-kian-tinggi-meski-tengah-el-nino",
+     "teks_terkunci": "HbQaWGSJGtkTShHQPuwBUHKs060L7gWkt+GiHUdM7jsOXbo7fEu4d/nBEtsva6b6c8mSkSauwm/B15CEhqBRs2ZTd88v/nU1AOfavBx4dgQ8NxR3vmm80S3TzmDpiECDKhJ9AJp36JZEsLpH9qqvJ6PAx7oTHN7nByevpQ4BP0Jdb4udRzj0fSnf2C0rzr221FgJBSNf7Bpi7yIVrpN9kAIw4322XaVSTs3ssyfVLdPqnRoFoRTISmUS3DVNnH+A4aWrrSQvH+Gi0yg2J7vKNiIEvVIa5VFW4ZPRLYpU+4CEn2Jc5Ig9g6OvSInXwwujAN7yRVxKMG/V5mjBoH3oiVco8n3lcye/ay9ehko4zC+PVVtVyoZBfktAj1xTS1BvP5kJBUbNcdIbKw8M92SpIWxTZeO7470jEqJfUhy573fQYdiP+WwFo+rXBAMsdsEaH4mcCLvC9D48T4/6EcJT9fXGOswY8Bzfffsu3BTwBFzrtrv4TwsLFRzIHPR4BfX6XOqZ9Bz9pEk7GwEm3XSDic96qruJLQENsAmcWkdzzbjNxnWG4LkaL59PvkVNf/pPwbqa3YEwGY3/92KQEbrhvROUH9SSOwnjf+82fXa0+epHLMTcVX8LTaXT+gStYNH3Im2qDkjQsgunoG+L9jK31YqU8Ww1JH5yGis+3wurqw36clftaI2pJCs+MsBwA/x+eH3bXsPw2MOjCxTEDSzeRLCK16F7PsHWvjxH5BE971Gea9U6NkXhlmm28sviWh5D1E7Oa8DbEV9p4iQw1zAYHes7fEzjw6FnH1Et9kTta0CON+j9RPZSb1dtT0O2mdLDIFCGQ1he2pd0HuxiBKLQ6SSDVQuz0nL3y60zg/E9xHOoaQFY1Wj+KiiH8xNQmbGdpPZclnpwHp7eIaqCMOtAg6Avhd84zC3QotyALzcHc5NU2ZANBW2XZLQtD4osv9eoBFE1xDxeVL4MlBGpv3J75coqlhnZgjp0MdAjr116h0/xTBcVmZCMKUejVUla/StVjwLWcZL4f16gPCeg902EbPyrkUvpzuR15yY85BpqunFCULzw4Fw8gXrXUZFVMFAHHxoMH3leyTGnRpTVFY/giDvLZZNl/FXrWMIk6Ge3Csn7hjs3amgmNz9eioowAIW4E4zZj8srpV1cuJRYVjVpzt+vekqtMLb2fZPz3uhwvkUOvsKTa3oj2tBgDm1Mn+OM2hQNsC5h6VA1DefBo6Y9qkFMX5DV2Ikpm0wetftuYJv/M+BA5r2XSrOGtCD2qdR/9TC8fTxMfvSoSJg/rFnTXfNUDnaNlgxa3ENzVhMBbBbg+MAAYT+NwMXuqcQBvGEPT1bnu4smeb7kniTmk1qX"
+    },
+    {
+     "jenis": "terkait",
+     "media": "Kompas.tv",
+     "judul": "Prakiraan Cuaca BMKG 9 Desember 2026: Siaga Hujan Lebat di 9 Provinsi",
+     "url": "https://www.kompas.tv/info-publik/706583/prakiraan-cuaca-bmkg-9-desember-2026-siaga-hujan-lebat-di-9-provinsi",
+     "teks_terkunci": "/kv3ZoARJtvbR/RuK1eEL9sqHsySb7GlR49NkEiGuVItNbNrOl0Rli5++jb16Vld8Q3NJf6MvOZlGSRkAglQ3wLEPN2zgmNvF3ZgdaZf6JHjamykIuHwXrX9Y1DgNW5DGJIorwM2bbQo5I1oNIxlQ5Ty2IHTHQbELClK6F+wMfpUnuhVblsnvKS1zfvJlNzS5o7epFQDKeXJY383JI6o44a6fb+iiQv7skrekaOu5a//nLzkCbsL5BikztPZYC5z8PpbLTmBcNYImKlojeRLuxOE5uxwrZnOaO+tDVt1oL+F3E4Q7NFUHm6GHBOCKXD2cDotr7kMNA06nQpZn7K2VZq39d/nmpQU3TRfu5tuxPlSeS5dUTFds1ZZ3prHIA+RyBy4ui9nkAJWclgAMCLokqhwq2PKohVMm502Pfdh3UCHVtVF8VAjqj2FS5wW3gDkTj8i7u7lzM5B2Vh27v4d2jlUadiLkSGcZCMCGM88gaB8GmkD4MnQyIpgHKj5pcSMdbtYgHUbpc7tXcZZVqfRVtfOlrQuaolWei1gmKKfVGHj8ljXV2aJWQeNSArDcXsTK0xmLjEhuxfopKpgfSi+4XH9/MyIVam8+C50U887emhlY5Of4dhd23vwqo+zmE9BB1Hsg2exJJlAJMtkqMKreGtUuD6lg7cxp+1IKQ/ZqX3Rc542zFHe/Hix7Iae+Azt33KlZJ2C/FavKVNnhL1Rp4miq8TONSpR63bFOkfKNePo5iYbpfuS81M7W8924XCqkaHoN+FETUSNApIUZProxZDRTDB9SL/Vp9vXBtNj9vFEMR/Rzww+kDKoIgSlMkd9Grg3Q3hG6A5B5nQ8GQnRyKYAHXETFQriGWB3n/FZjVTgihPn2+8fBqExM3ZfAjtqyVThPNN6Xt3zz7ELdubA/2iTCqNoRVZFVNa1McMmdfJNJXUwTz99jBFmOBYYlN912CCEiel7uRFBNwMqZ1YgO+Dj65QAp3sIDsBtWEGm/Iy02cKcUncW6pUUbrMa3slQVmtHiHnkv65R2robILz1DEjxXov5E8iM34pqV+7Jez4/blimUhVPGifed0W/7JuzuNcxIh6bCNSVjJkOrUFgXK28VBNi2OyQOkEct5BCImtZ7ue/l9gVhYMweNQRFgoJF4fpl71ddClu3yDRVUhP3hZnqUJqHtQvbY5FMD/TgS7cwS7jVmTThKgXUvATuWB3urH/4EA3ACftXnh7AwBWdvmJ27IUTTznCA3+lPrhd3iaxIbprQTueQPfu2StOvX9YxbIwDRl+LIp+vnrL2f84g8nHgpd4t2fCxWA+PchHtyAstg0XNIELMvxNF3Bns1An+Uq/Njc9QUYH39sJreMUmBrAocM5jTD7HPQpPYDJmMpTdZt8mqGKH/GwvVPAWfCRKZL9p/FqzK9M0IxACsOZ+zOb+qlOd4fe5kxM5LSEhINImReD6mASa/Lk8N/UCRX2INdeZtc/u40rcmU4c15aYchx4fKC7M8kp5LzfwYdYtGywu96y4KQkIJAxSd0GjOlZrKqevQ6ZPh9CT4vqu69nZnGpydj89FkONC4o6KQB9ootsjkhagMPZnSXLTl/ahWXwjrtA9p5VGP8bFIMXXiGSRUEYeV+bu0G36V9cOGHo="
     }
    ]
   },
   {
    "id": "bfd4670938c9",
    "tema": "Kota Bogor",
-   "peringkat": 5,
-   "label": "Jadwal · Lokasi · Keliling · SIM",
-   "skor": 9.3,
+   "peringkat": 4,
+   "label": "SIM · Keliling · Lokasi · Jadwal",
+   "skor": 9.2,
    "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber antara 10 Dec 2026 dan 11 Dec 2026. Inti pemberitaan: “SIM Keliling Kota Bogor Jumat 11 Desember 2026 Hadir di Dua Lokasi, Cek Jadwal dan Biayanya - Metro Bogor”. Topik yang sering muncul: lokasi, keliling, jadwal, sim, jumat.",
    "judul_utama": "SIM Keliling Kota Bogor Jumat 11 Desember 2026 Hadir di Dua Lokasi, Cek Jadwal dan Biayanya - Metro Bogor",
    "kata_kunci": [
@@ -407,21 +283,21 @@
      "media": "Tribratanews",
      "judul": "Berikut Jadwal dan Lokasi Layanan SIM Keliling di Jakarta, Senin, 21 Maret 2022",
      "url": "https://tribratanews.polri.go.id/article/berikut-jadwal-dan-lokasi-layanan-sim-keliling-di-jakarta-senin-21-maret-2022",
-     "teks_terkunci": "D0iCLVrhhuag9hsPCAcIINfDeV6H85E/eTbY8CC8RE+LGnjsYttl08fp7McMASM5cToqfWl89nocl4rXoPgQMo2aCgBDXccYo2KDI+KS6y4fU39WR/wxPiRHiq5LdXUTKVvfPBH46+oNOHMv+Qwqm3eyIWN5REkOKL0yYnY6hzEjgLPOjvqWaSsDohxKmT8kD0onW3Y2PRzh7eTmFxCJZoOPZuZc3YnH6Z216SrIxMx3JTAneXu3vw67m/coHj1rf9uYLdqUvjcUt7sppRoVLVvTguxzo9wUNbfphdmpBxmZhiwz8L74HKTpbMDfRcJ+ZmM8yQcrGd0kf0D7ybpENU15Zn3dK0OATEC/g+Z2zvu5QN1oT3vrGbUXc0E9LEZ2oOQr08wXLWcexbC9pE5NMuTsIyH9UptByi/kanEKxmd/reU/9BbAIP1ghwB8h7yTbPLIVHXtwwWQfF32sfdCxmvLDBdIrlOb8NsFTb0K9Ely+/kMXgRZUMZJ7KMaHJL3nHQN6OFARFgWxbGu0nsAWSS8os6dkru/Vf2GODKi5EldCeugPVN3VKIX3wblurpqEE7CU7a+5ElXwQco5O69HKXJ+Ov4er+Pq90jSm+nbZ+E/C40pnzYmqfz4gilMTRPlgVu/e+/CMEd1tIAx4WiOW0oDsG7yMgAdIfTulYKrLjbZ5DYHFi85ThZ7cOdES9zLcH+Ks+kqachIECXJi0kEg+bgn7mWxp7zcyft9oNHxhwLe+xjO+I7+Xrg0ig+uiztB9PX9JB2HDpZTMDbHAlVSQWABUquCeuMmt44i+DbEY+vrpF2VMYS97mCROPHih2XFljlhDwSuWLUTK3m2Q8qJIh0CfHpPdVPuaLN6RtHlAwoMpJsXt4mSnZkw08HDoazMn0csMESSpiUxzchZlUyw705fHqUg8RPWxkZtjkMuDJ+yvAt6TqKs1vbuoTPKkfGDeK5JzT4oxX0q9IzcJWNcd+I/EXy+IYBL7SdAgCkZt2QBJAbtoHE49+Nn+OumYHyyZXh/Dztt6abXzbzKwWlBI7wphRmitGKjwEhiN+N7jsmZwo9o6gexDJaUlj6dx2kLKvItDP3LM7Asn1+rmAXkL2ViDflTkRHFpDqirW0ADFzOgS3prKViHxMEID1krUqav/fnkLf/F8k4MdFtHsLzZo8WshyVOFHgUuOPIBxnsBfPOcDP4b62baG0sNUZa4RnRfmUSlpta1NpQXCCm2m4baDiTILF/LvXOYoLIRdATOOkWjvUQsgh0XyfvbNUdjBCKuQhNw5UTHYkVUijW3wMm+lq0yMSztu1d6nWntNQvjky3QeFPCg6aqG58PMAwMdI/y5Z9qCQACj5Z7XTe0TRXgYUx/k8OqtDj5fr24PsDF/Zt6SKT7BgjGQ9/TWsXgz6IuD+HUrkc6pEwqODC/SFnZ9cB2/5x76al0bVC8sgPoFJi5cS8o5h/chvBYqceCb7GYauDI8f3WjJYOyrnhXQ9Npl1rXdKlkgtlbWAXdHSRBgUBErQETqyIRajAHSJZFXE7x9lB831JuuJQk9kYkuD+5USvTyA6PU2w8hE6Y+Q1GYmVGul5BPRhprFaEPkgEyahvh03+8o33xS9130YfEqKhA=="
+     "teks_terkunci": "Vp9yRSdRkmyJYGKPo57D3rjmuMAL4A6K/dpU9P7EC4zXv2vA7rddqZAJfq6fChx0xK3QR42QKNrMs44Ue4MCiX7XPd5TPpZsy4yEJuMhUK0tPXjBoahUgcU9AF3r1+j/zQeVKNtnRH6iqPmgVX+hZn9xtGVy9wff0RnwLfUYATS5KZyyGq0FGEtgPzeYViuBWlqcLdCPWO+RfTeLy7Cu7L+qjN6eatIlpwv/8kC49wIk8XWNJ5QKiPw9ZzkKTvxWdQ/m1fvQPwug9OQA06K4639VaExbZ0UfJQbUGcZCDkuDAB3ZLYHtkF706rKL3tqFVLdxBYSKpAxJvNCzOxfsQjdpD+LDfwuDcFbdsEDnssS5m0emMCIEKo1yYI60KzNmnQxJP2r6193lqApjQcdtivUeE5XEhw0VH4zy3BOlr/6MFMg3Q863EYDQeOhX0Ds4VeEasTmqNorS+5AhwemPNXAI60z9DcfCRXN00JRAiWj0aBXxjIYYUDueZNtobt6knxnFWh33AzkRuUhOLNtMegKUe2IkoRT5xy5k6gi9lnQZPNwB0DglGeT8JxU5OHPOdRyeWMuKJU2PMtDNoFMpM5Vta2X9McBEZaTK3Te5q3/+RvWJ7nF3k4vrms7tLbiAlEeohEAdPFo8KJ1eUe/Gfe4eZxXyGc/xkEd0nvCaDW0603tRdq1SJdFr/pVz9dROzJ7eZUU6S18OvESaRv2K86aVnCk5xyFBu0nH2+1GCivVNniexDZrxi7wu3fy+BrMQGnlba7yg9xhb2gTPUEknPEf6sTgjgzVj/6lP69LV4V1J/peooJ12YZcAV065XBScG5leECAAzKP2AzzLABEiDY/97JBHWDaWnPXlPkpr7wvgU4bhuss+yDLxHEeQGGNay5AeVTS5v03yemWLLwSH8A4L9BFrJP39e5Lb79fPnfKa3KVWz0bNvZSvGiXi5TaNDqAHRvzCrVxZzRO1TEy6Hbn9SIi7PXjHShx5QekeBnWMDuJtsKSa2D7IaPL0VoL+g7py51Fqk0zHQg+zz0VhmHC/yTax0MFhuQ+M1iEG7x+AmQzbeeqwS08/FH2Nk79yk5/27i2eEScCveeXZP2Uu92cLJeys1MVsBQ9Ml8z2woQLlbsyTbxYrh8wCEqTLxpPZfcbZhs7vKjzU7MRdcRFKsAG5Xcb49jW8g1+AEEc+iRHhrdB+y4BDRVe3pWuiZn8SGWe6cmsqlavFN6d+b0aZTZFJ3+h26uipFwBsdEL3khqX8nX4PAdKG9FkGHaau20o9pplynD4KM/G6bH9iZMVmJd0kBXSry2NorLAitPvnAKcAFrvjXtxOnYLjKl0UvfdFOVxm4fsPBDiXVJxomoNSnKya7qVd3sENNZWhAcBMe+VMSPRUObQYHxNuipfWzIJUt9Grzeu0gUo+CjwpvmKhOhgHH1o67iuKvex4CHbnxbfkFwyApToywSewX+83Ep9Iyl7ccfKJXM6Qf1eCKp+dOU4YIWZYMhJGApvKkucuwjaEdDFr9A7a0b1Ew8B8mR4Leb9eaRVhrBN1TxvJOPfNyWO47KPQvZm8flEhLINfNAHykobOSS+C3uVE55YsfN5U8m4e+zyvLanKo72iGB6AOw=="
     },
     {
      "jenis": "terkait",
      "media": "Antara Sumbar",
      "judul": "Jadwal dan lokasi layanan SIM Keliling Kota Padang, hari ini Rabu (09/12/2026)",
      "url": "https://sumbar.antaranews.com/berita/794571/jadwal-dan-lokasi-layanan-sim-keliling-kota-padang-hari-ini-rabu-09122026",
-     "teks_terkunci": "jQW9T7F/gwVP3VN7MOaeaaMHFXw2mhAyh2Rl2RI2TZDcNavNDKowRuvwFtdol4rajJk3rPiE5sGdaLj9wugQmqEsriQNvSnde5dDTj6EOrfbsPtBZsIcOM1mVnkkjZ1OE2amwbhOheMdKyZ5bfjQtkFTTetSEBYgLgSU0GHu2N9l/2VoDf9c2M3Mx4F4DCdYrcpDyy3XCddzndoUazWTm4FY62gdv+L/jjPVGcpWCCEaLkFb2HOdbkCAGDe1S26E2gdcPW9ygXifgLevD5stIhcHaiTwml07Zkhx0B0/aQ/6mr5kil2ZzfEgOtmULfJyLUR2msKxRcjoTuVNRNNlt6rL1gNyGRuNTmWjBYsiwCFYQMiVRv0guebh8EueAqjW9V56feI381Qdnz69EDkT1298j3ZNcaPzL9tvFqWU+ZCI7IzPRIYjGbAIas/nKtC8ocjKM2mpycvOAcetYd8CaMJBHCEpgFJMdgABUQM="
+     "teks_terkunci": "J/zFLxx/Fl2Ta2SCK9rJC0nnQo4h1FEyCBcCphoHTy+qPrLPovyPWGVKvZ8GKIISe0NTPqlASM9E32kKfd/ejWy6vImRCKOiEtzl+5WegBKAz+QMt5DXVveKuZXGlx8utGVa4DXFR6mGih1ePKtGSYw0JV0jq/OZz2eeNuV5NgoPEsr3IjuQ2zbumnzIJ/5YfZ+kqIXcF08OOlrkh+AepLMjUbNCpHuQJERrf6Z+KsRvk28WMYI1Skl+32B6tiAhDig/7heo2zT7C2rWtzTu9kSVUIEGYHAqukC2XfkuR1bJ60cGygE5vKMNkNpr3BVsObjoIK2DtNX4nEo9UNt68kvxuShtTc4Mmo6+8JycMEYlL7F+N06JgNMKxeJUfdk5P2PC+1smupQ9Q2bbX8PYxxZPlyTjinOzdC2Xdx4EAKbqpg+551KHuGKjhWblZQKBzgZvsQaaohiOsPznpqubmiJ/NVRWcFQ1n6n1tEY="
     }
    ]
   },
   {
    "id": "22ce309dca14",
    "tema": "Kota Bogor",
-   "peringkat": 6,
+   "peringkat": 5,
    "label": "Creative · Financing · Badung · Skema",
    "skor": 9.2,
    "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber pada 11 Dec 2026. Inti pemberitaan: “Pemkot Bogor pelajari skema “creative financing” Pemkab Badung”. Topik yang sering muncul: creative, financing, badung, skema, pelajari.",
@@ -469,21 +345,76 @@
      "media": "Kilas Bali",
      "judul": "Pelajari Skema Creative Financing, Sekda Badung Terima Kunjungan Pemkot Bogor",
      "url": "https://kilasbali.com/2026/12/11/pelajari-skema-creative-financing-sekda-badung-terima-kunjungan-pemkot-bogor/",
-     "teks_terkunci": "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"
+     "teks_terkunci": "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"
     },
     {
      "jenis": "sumber",
      "media": "UPDATEBALI.com",
      "judul": "Badung Jadi Rujukan Kota Bogor, Strategi Creative Financing Disiapkan untuk Pembangunan 2027",
      "url": "https://updatebali.com/badung-jadi-rujukan-kota-bogor-strategi-creative-financing-disiapkan-untuk-pembangunan-2027/",
-     "teks_terkunci": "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"
+     "teks_terkunci": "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"
     },
     {
      "jenis": "terkait",
      "media": "Head Topics",
      "judul": "Pemkot Bogor pelajari skema “creative financing” Pemkab Badung",
      "url": "https://id.headtopics.com/news/pemkot-bogor-pelajari-skema-creative-financing-pemkab-90654365",
-     "teks_terkunci": "vyDN0eiTxeZ7lYN0SAeGsoZPEdkZAQ9ODJOB1+Ful3Ek4jWFozF3YknAUOba408eNTeb/2cf5ZaAuE4vFZ7DEJHgrrzjpGzfuGtekOy04OwZe8kK/Lth+udzsYNZ9+/O3B9ahvz0zyn0vfu8X8O47F9Rj5afOsDisav71P281+JHBeb0lRHzj9tAlacZ9eiWgwh/O21udoiA2fhrz1Ia3u0HFgvFTrE/jRMww8iIWUeSr9Fwa/X57caRRMchRlpgZG5PujhIcGejHAlK+viGCkdzqLasUkQm79o8mKAC0oEMSqW8UvFAISL4E9S4hioWpHa5JFnmk7Z3JpLmUMzdin7jpvO+O1VuWrq3TrG2CuM+FM8MUBQMmxGCrvg7RkPsoA1SwToXGCU7Q6hEGbv7PQBIefD/mNMPgFU77LRRBnzRosadQl+GFNrBsJuFARLX3cjrj1ODNWINDVnYSPshwrpc6TskeSfBfGWJaBs1iOdU2Y5kuR+xGsms9/6bvY7WH5HBEz5+hZ+XQRwT8u2EEffECu3H/v1MM42g0V+99Kq/yU5xp3EpsnTuF+d5Q7G1Gj8ShMHY6PGwOdbGTU0jOX8IFcbe27KzgRh02jtrYupuDCRBD2E7PzcL0VBQjIzgiAn+BEk0CfxtYRcoGdWy3Xs7rEyo0ZRRaDXUep3x6JJVxbdu8m/xAAp4Tvc1ctdp/H69c1lQNE8vSTmr7vSxhTkuvYw6LDcPQV84L87rrKXQY69kKJM+x/0E8lwZf9zG0G3W1etlE5Zx2rR6qsjnfU+rbWz//jz8l4gvndDxsGht2q6XApRe0ElGLTSAje45TuRpcvJAp24E7f+rfSH3+SwljIIXiLHhmJmelq7P4RgrPSl0xY7Vqt/pR6VFvj7PN7K3zpgXUZas6ldv/hi0eqiU8/SYSgzdE3cX9nOkWiFCnGR8oRVT2O8L5KNSp5TrakjE8DZjB0H/XTfOlY6c2iIzk8r+lqTbeWapcf+IGAYmCYqgcEyXYiva6a7srFYNQA7bWrsxRT5uP5SLUTBFA118pzWQzVsKhNJLbJfNllWwdCCZIxU+MOgje0mYOuuSIep2DBsSnxOFvd/YLxM18JcVB1pSvLCz8DXoz39l23G2IgnyHlANMkSq4G5SHo8jJ5d0Q2Ci7aGWM4AWFEZCAdH5n5y3AFQOjhgSXwoy3O4MkRknW9Xr36FyGBG9TORdVRNdiS0y/aaaVrzjqym21m7brsjThQixkjRqkPGqqzEwq7N3oStx6XwuP635KpgvW0dbJr7PNmdmInqWQAnFrVHHKc0DuGq/256jZvA/6CSmmCjLPRPgYmB5HTx2+Eo0NjB8r22f0NPt7J+Ouu7rzdq9PcJyZRb8xiNDY0voxTu2bU4bvYbRHQAaP7I1FV0PxIijfQUgL0IeL9YwAV/zNmzAc0NnPjAUmhUm6lSwLQMlsaBVQl08eB54xMOTf6KrJZAsLuzi0hpEfXs9sNR9B4yZR0L2hfwxSmEDIf46ScOvjyeRLH3texrM3tw1pbgaMuX0Bm6SOtS1tWbSqrafsP/xiHkaSQzqKobFR/cYCqpy2mH7yscgQsCTZDqTBHjqAAF9rZ9CkQi4gvheW30rqE9+xMDp7yOvYqCYAOGTE1SZxewR4q9dgaw3cUhXuT9o9abUFaiWLksRaEJ79iKE5dxPYU8Q0BtidWeuGRO8YM72hN/hr+C0Psmkvu6CP06A/5hXhtlpWZn/3oK6DvOZxcgv+eSTKQxOsJ10fpz05VFsLJeS5YkySjUfLMLdN/PHLcYlpeEt0gvXut8i7Bkfs9FqQcwYt0uWjmvLuYWaKOXDtTJRisoffvceB/NgHczfspZgLBOt8/uGHkYCZ+F7cobtPESfW0BFLdD0n8wsvdYcqCETUE/MJ9ZewRaCIP6/E8lk7S4jMCm+QEzjpgpBuN6gADo9NyQbwi4fjca4V4lvXPSRXDA/sNDBA1jmanCfdA=="
+     "teks_terkunci": "lBDQT/7rIpLD0JkRJqr5wFG6BFDR3/7wsKE0A1SXpPdgfFwQlQ2BAJ3B0LMDQW/hmn6bzvVQPB0DC2PCiMKgFNxyI7IU4D/XTj5KJCZocWOgTALL9KABBmdhaeUYzRdrEVkvAW7nloAVZw0Pd4egveE2z8nyGXU9MGxGh1r/n7jotJBloQtPoaQQVkLCbkLgmaHW6JkxU/imgDZ36vWy2ELP/sKH4IHJ/vtcNyVDJXSg46q5ovmKJ/LYmSA5WQLOmMYlliLoVQeCMsn0XvvbifQQSLTHkWcVWug9H42xF90jgYhrwPTPljHLDmr29lpZ2LFcQxpR9hIblu5gBmyu1JDi9hsGbAOCKl3ZjSh1ud2grr/RUs9fAgJ6zja06im9HPUoGHJngkJQobItTFQreS3ZKEEZ/uB5BYRjfDNnv0S9gLOc/YQtM1XDDaeZReFTNAhzAhgD39PTPh94j/m9+YEeNyQ/ZKh07Jgcqy7xV7kvqfE6Z6xTJ/LEOxZi5EYlLd0LQGF79fagFJhF8QFarThl3p57HpcgQhFXre6hbU4bmpDN1qXcPHwzqzHAS/Jp8+ToAm440Os4WMT2Zb3Z62JNGEvS7muSPbnWqtO+yIssYY4NSEZbIFTvDGJGD0VM53yFDfV5f3/nymyLrHqaKpRnRmmxzaQQxb/UMbCkLBSeYMk0wEYm/Slb9Zs7QUTM0p2R5Sz4HCfcgOLXnioqSYkzeKSYy5wBf4w2E7Hx1OrnE4uoSP/30/jTm4MzTKNV6hxoDRqX2ZUgfcE89xpm3+YC+782ewhYf6JfFs8c/8pP9mxfhqpAZEiB24Uh2CJxbOlI+pXXurYhYt4mRy486DbuQOotpalfKZLGZrBGHlKya0TC236LiGWefiWzcxOTLGLNF5ShBJh5NROI44jD74jeJ4r/io/W7b9AQGpGVvia94XDvLDdlKBi7/dskHNBHuAtabR5MA+PASeeRiXAFtXaRPC2WLZA6zYq3ufUmYMOcZNhjTaEN1r0SOLE6bT3YnCqBgo4GJTXp/z/LbjuCl8tFNdadckJi5+PuShVEQbFhtZQYsdDGxgVnJjJiS62OmvwoXP5YBhiwH5yPL0GmJvmzdttZcEJoB4lMpuC595kSvxPz78MSOrWYVPpJ2wEUrsM64HGp0Y0XXKUbGiYVTwJdLYZXP010M3eKxq+Y1F0Ss9cSRK+htQAFmDb44QDAQAmHt8uu/TZOah2U1o8gikS+x5YLZmemN9P+JJ72LawbI1ll6CtacLJe40HO4XjFSL8tvMyH+GMYoCIYTyoZVQ/J8OJGCBtWFL5aLaIhcjNnJOAFOcDtdhnJ86Io3Fr1Z3Etwrfip82zN/Ph/ZOpN2QoSI3xL/uCDlW3gHA8BpL/QNiVQY9v0AmXQGxq1Dr5GJT9P/DMUU5zz0o4Irc/SQEpRtTcddP9EmZkx+6fg0uvpvfgL//GWWZTF3Qtj0q30l/bFPwqBSD/w48T+s7ZQZ0Dl/OvbbidoM/zyxCZOZuQrWPRd6JFL1QMwXv/uCZ9yYAsREhdSlERa4Ena9QJ/C805Bl/4QhjE4eZvUVk+blklbj2esTETgM08kJtfS9w5boBYoSI1y5iQ7An1igfvLWlB5dMUPXn7INH2zAFJAKsDWTCPyZBGnkXubovYzPd2StDECKXLM7u7UtlRBR20VNGUbfwliWxq9Pvxf3hpdh2L8kfDr91Z5uhc422CLlC3EVIZiTaqknFfYddjEqR0E0nviMhPmevkHjEdiNl99cnqGASUQmKoScr6qWAYD0ll0JfxZj09yKVDAKuUvQjgBSEvac6ow08zG/FRd9tqiK6aQ7Het8Pf4rE3R2iSdroxRMyFIMgEzCaJxxqBA6lKciPAnk0TROoUATkzgqIrTpyj3uZV6ltg1RJo82FXyo/inFIP91gV8ME5v4HqjdbxF0lNz/wsSA+bijmUnxJEgFcLEREwIY0rlqyrJMXGEsgg=="
+    }
+   ]
+  },
+  {
+   "id": "36b3d6be430e",
+   "tema": "Kota Bogor",
+   "peringkat": 6,
+   "label": "Angkot · Tua · Persen · Wakil",
+   "skor": 9.2,
+   "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber pada 11 Dec 2026. Inti pemberitaan: “Wakil Wali Kota Bogor Sebut Kebijakan Penghapusan Angkot Tua Hampir 100 Persen Tuntas”. Topik yang sering muncul: persen, tua, angkot, wakil, wali.",
+   "judul_utama": "Wakil Wali Kota Bogor Sebut Kebijakan Penghapusan Angkot Tua Hampir 100 Persen Tuntas",
+   "kata_kunci": [
+    "persen",
+    "tua",
+    "angkot",
+    "wakil",
+    "wali",
+    "kebijakan"
+   ],
+   "sorotan": [
+    "Jenal Sebut Penertiban Angkot Tua di Kota Bogor Sudah 98 Persen, Razia Tetap Jalan (Inilahkoran.id)"
+   ],
+   "sumber": [
+    {
+     "judul": "Jenal Sebut Penertiban Angkot Tua di Kota Bogor Sudah 98 Persen, Razia Tetap Jalan",
+     "tautan": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNUxLcjBIUjRweGo0SnphVnlWWko2YUZ2dDE1NndIUlFTcnFkV2c0XzAxcEJtQ3RKRGJHMTNQSzhDdVh4VG1xb3JXa0lfeTk1ZktwMUhrRmotSjZJdnNxWHl4UlhIbG1tWHZUYncyNmo4d2ljNWRZZ3MzX01KOVlZd2FNR0g4SHVuVEg5WmZfVktFUUZxOGZuUmcteExkOWxyVllYRjdhMTJmM0VN?oc=5",
+     "media": "Inilahkoran.id",
+     "platform": "Google News",
+     "terbit": "2026-12-11T18:15+07:00",
+     "cuplikan": ""
+    },
+    {
+     "judul": "Wakil Wali Kota Bogor Pastikan Kebijakan Penghapusan Angkot Tua Hampir 100 Persen Tuntas - Metropolitan",
+     "tautan": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUjg1OE5QcHFuZlhraVJQTU44RElMR0tDZmhzTE1GekxxdHd5THFWZVBsbDZpSGhLMHljeEJmaUQyWXphd090MlpZU0hQa1FfcnRmZ29PQk51bUZiQzM5SGR5NWUtcFlPTFlpNFU4MVdwOXlmdFZZSmFlYlh3RlJaMlZmU1ZxYjRhZmFnUU13X2g5SGVSbXlnUlJjRnVFQmZzRFhEdXFkOHR6WW1lMmJUMVVOdXRJcHdlSXJQQTI0T1F0MzBfMFBnSkdYS1FfNFVQaXYyZ2Rn0gHbAUFVX3lxTFBPZlE2UHhJM1VGR2JDaWw5a01mVXFsQUJFNkpsakQ5cWlfS2pfNmhGMjNQYUZFNFlWTkFFUzM3TXlnZ3RwbkZWVUtHUmdHRGNJb2FzVnhTTGxrVndjbHRzZGlQLXZVSG9oVVpSVkR5S1djcExMcUFrV1FQVGhpUGdHR25QWEQxNHZ1R3gwZ0VsUFVZbjYzLUlKbnJVa0I2NjZLYzMyTVNlVHh4eFM5YXZVM3FISE9CTXVtUXozbG94NWstTHRiTHpLbHZhYWJsWjdKQWk4UGhQYUJ5UQ?oc=5",
+     "media": "Metropolitan",
+     "platform": "Google News",
+     "terbit": "2026-12-11T13:46+07:00",
+     "cuplikan": ""
+    },
+    {
+     "judul": "Wakil Wali Kota Bogor Sebut Kebijakan Penghapusan Angkot Tua Hampir 100 Persen Tuntas",
+     "tautan": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYnlINFQzd00yNE9DWEZib3QzM092M0JOS2Jfd3pHbmlvNUg5bWM2ZFd6VzVvb3lfQXM4ZmgzUkduTkRBNDVELW5Cc3ltcENPelVDOFRJUkZUVGNWRlp5TVg2eHRrSjFuZHlfUkR1MndzM0E4SkxjVWtjcUxnWXQ1b0hDZ01YX0xtSmZncUg3WHdpVmNRajZLTTVJSUJtWG5DX3lnNnhNR3hXaW9vTkRHYWdEZ1FSUQ?oc=5",
+     "media": "RASIOO.id",
+     "platform": "Google News",
+     "terbit": "2026-12-11T09:20+07:00",
+     "cuplikan": ""
+    }
+   ],
+   "artikel": [
+    {
+     "jenis": "terkait",
+     "media": "Radar Bogor",
+     "judul": "Penertiban Angkot Tua di Kota Bogor Capai 98 Persen, Jenal Mutaqin Minta Cek Ulang",
+     "url": "https://radarbogor.jawapos.com/amp/kota-bogor/2612100080/penertiban-angkot-tua-di-kota-bogor-capai-98-persen-jenal-mutaqin-minta-cek-ulang",
+     "teks_terkunci": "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"
     }
    ]
   }
